@@ -1,0 +1,6 @@
+{
+  "name": "Aasra - Cancer Patient Donation App",
+  "description": "Cross-platform mobile app and admin portal connecting donors with verified cancer patients in Pakistan & South Asia with JazzCash, Easypaisa, and Card payments, verified receipts, messaging, and donor dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
